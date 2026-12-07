@@ -13,10 +13,10 @@ function App() {
 
   return (
     <>
-      <Headshot></Headshot>
-      <Navbar></Navbar>
-      <Body></Body>
-      <Footer></Footer>
+      <Headshot />
+      <Navbar />
+      <Body /> 
+      <Footer />
     </>
   )
 }

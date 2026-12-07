@@ -1,19 +1,11 @@
-import { useState } from 'react'
-import heroImg from '../assets/hero.png'
-import reactLogo from '../assets/react.svg'
-import viteLogo from '../assets/vite.svg'
-import '../App.css'
-
 function Navbar() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
         <nav class="nav">
-            <a class="nav-link active" aria-current="page" href="#">Active</a>
-            <a class="nav-link" href="#">Link</a>
-            <a class="nav-link" href="#">Link</a>
-            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+            <a class="nav-link" href="https://github.com/briantgil" target="_blank">GitHub</a>
+            <a class="nav-link" href="https://www.linkedin.com/in/brian-gil-a65660112" target="_blank">LinkedIn</a>
+            <a class="nav-link" href="https://www.hackerrank.com/profile/gilb1" target="_blank">HackerRank</a>
         </nav>
     </>
   )
