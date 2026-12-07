@@ -5,16 +5,17 @@ import viteLogo from './assets/vite.svg'
 import './App.css'
 import Navbar from './components/Navbar.jsx'
 import Footer from './components/Footer.jsx'
+import Body from './components/Body.jsx'
+import Headshot from './components/Headshot.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
+      <Headshot></Headshot>
       <Navbar></Navbar>
-    
-      <p>Hello World!</p>
-
+      <Body></Body>
       <Footer></Footer>
     </>
   )

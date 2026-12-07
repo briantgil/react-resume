@@ -10,7 +10,7 @@ function Footer() {
   return (
     <>
       <div>
-        <span>Copyright 2026</span>
+        <span>Copyright YYYY</span>
       </div>
     </>
   )
