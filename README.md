@@ -14,3 +14,38 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+## Customizations
+
+make new react app
+```
+npm create vite@latest my-app -- --template react
+cd my-app
+npm install
+npm run dev
+```
+
+setup bootstrap
+```
+npm install bootstrap
+```
+
+src/main.jsx
+```
+import 'bootstrap/dist/css/bootstrap.min.css';
+import 'bootstrap/dist/js/bootstrap.bundle.min.js'; // Optional: only needed for interactive JS components
+import './index.css'; //custom css can override bootstrap
+```
+
+example using bootstrap - use bootstrap in any component
+```
+//use className, not class
+export default function App() {
+  return (
+    <div className="container mt-4">
+      <button className="btn btn-primary">Click me</button>
+    </div>
+  );
+}
+```
+
