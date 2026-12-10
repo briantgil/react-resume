@@ -1,5 +1,3 @@
-
-
 function Footer() {
   let year = (new Date).getFullYear()
 

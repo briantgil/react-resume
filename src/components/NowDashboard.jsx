@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 
 export function NowDashboard({
   githubUsername = 'briantgil',
-  gitlabUsername = 'briantgil',
+  gitlabUsername = 'briangil',
 }) {
   const [githubData, setGithubData] = useState(null);
   const [gitlabProject, setGitlabProject] = useState(null);
