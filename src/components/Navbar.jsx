@@ -6,6 +6,7 @@ function Navbar() {
             <a class="nav-link" href="https://github.com/briantgil" target="_blank">GitHub</a>
             <a class="nav-link" href="https://www.linkedin.com/in/brian-gil-a65660112" target="_blank">LinkedIn</a>
             <a class="nav-link" href="https://www.hackerrank.com/profile/gilb1" target="_blank">HackerRank</a>
+            <a class="nav-link" href="#" target="_blank">About</a>
         </nav>
     </>
   )
