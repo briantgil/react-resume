@@ -20,7 +20,8 @@ function BaseBand({ children, bgColor, textColor = '#212529', minHeight = '250px
 }
 
 // 1. Light Gray Band
-export function LightBand({ children, bgColor = '#f8f9fa', ...props }) {
+//export function LightBand({ children, bgColor = '#f8f9fa', ...props }) {
+export function LightBand({ children, bgColor = '#F8FAFC', ...props }) {  
   return (
     <BaseBand bgColor={bgColor} {...props}>
       {children}
@@ -29,7 +30,8 @@ export function LightBand({ children, bgColor = '#f8f9fa', ...props }) {
 }
 
 // 2. Darker Gray Band
-export function DarkBand({ children, bgColor = '#e9ecef', ...props }) {
+//export function DarkBand({ children, bgColor = '#e9ecef', ...props }) {
+export function DarkBand({ children, bgColor = '#EBF1F8', ...props }) {
   return (
     <BaseBand bgColor={bgColor} {...props}>
       {children}

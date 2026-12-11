@@ -46,6 +46,15 @@ const SOCIAL_LINKS = [
       </svg>
     ),
   },
+  {
+    name: 'Resume',
+    href: 'https://briantgil.com', // Or link to your resume route/file
+    svg: (
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+        <path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm1 7V3.5L18.5 9H15zM8 13h8v1.5H8V13zm0 3h8v1.5H8V16zm0-6h4v1.5H8V10z" />
+      </svg>
+    ),
+  },
 ];
 
 export function SocialIcons({ links = SOCIAL_LINKS, showLabels = false }) {
