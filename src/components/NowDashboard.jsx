@@ -2,8 +2,11 @@ import React, { useState, useEffect } from 'react';
 
 export function NowDashboard({
   githubUsername = 'briantgil',
-  gitlabUsername = 'briantgil',
+  //gitlabUsername = 'briantgil',
+  //gitlabGroup = 'briantgil-group',
+  gitlabGroup = 'briangil',
 }) {
+  const encodedGroup = encodeURIComponent(gitlabGroup);
   const [githubData, setGithubData] = useState(null);
   const [gitlabProject, setGitlabProject] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -16,7 +19,9 @@ export function NowDashboard({
             `https://api.github.com/users/${githubUsername}/repos?sort=pushed&per_page=1`
           ),
           fetch(
-            `https://gitlab.com/api/v4/users/${gitlabUsername}/projects?order_by=last_activity_at&per_page=1`
+            //`https://gitlab.com/api/v4/users/${gitlabUsername}/projects?order_by=last_activity_at&per_page=1`
+            //`https://gitlab.com/api/v4/groups/${encodedGroup}/projects?visibility=public&include_subgroups=true&order_by=last_activity_at&per_page=1`
+            `https://gitlab.com/api/v4/groups/${gitlabGroup}/projects?visibility=public&include_subgroups=true&order_by=last_activity_at&per_page=1`            
           ),
         ]);
 
@@ -56,7 +61,8 @@ export function NowDashboard({
     }
 
     fetchActivity();
-  }, [githubUsername, gitlabUsername]);
+  //}, [githubUsername, gitlabUsername]);
+  }, [githubUsername, gitlabGroup]);
 
   return (
     <div>

@@ -18,7 +18,7 @@ If you are developing a production application, we recommend using TypeScript wi
 ## Customizations
 
 make new react app
-```
+```shell
 npm create vite@latest my-app -- --template react
 cd my-app
 npm install
@@ -26,19 +26,19 @@ npm run dev
 ```
 
 setup bootstrap
-```
+```shell
 npm install bootstrap
 ```
 
 src/main.jsx
-```
+```javascript
 import 'bootstrap/dist/css/bootstrap.min.css';
 import 'bootstrap/dist/js/bootstrap.bundle.min.js'; // Optional: only needed for interactive JS components
 import './index.css'; //custom css can override bootstrap
 ```
 
 example using bootstrap - use bootstrap in any component
-```
+```javascript
 //use className, not class
 export default function App() {
   return (
@@ -46,6 +46,54 @@ export default function App() {
       <button className="btn btn-primary">Click me</button>
     </div>
   );
+}
+```
+
+setup react router -- a second page
+```shell
+npm install react-router
+```
+
+src/main.jsx
+```javascript
+import React from 'react';
+import ReactDOM from 'react-dom/client';
+import { BrowserRouter } from 'react-router';
+import App from './App.jsx';
+
+ReactDOM.createRoot(document.getElementById('root')).render(
+  <React.StrictMode>
+    <BrowserRouter>
+      <App />
+    </BrowserRouter>
+  </React.StrictMode>
+);
+```
+
+```javascript
+import { Routes, Route, Link } from 'react-router';
+
+function Home() {
+  return <h1>Home Page</h1>;
+}
+
+function SecondPage() {
+  return <h1>Second Page</h1>;
+}
+
+export default function App() {
+  return (
+    <>
+      <nav>
+        <Link to="/">Home</Link> | <Link to="/second">Second Page</Link>
+      </nav>
+
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/second" element={<SecondPage />} />
+      </Routes>
+    </>
+  );
 }
 ```
 

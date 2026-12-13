@@ -22,6 +22,7 @@ function Main() {
           {/* Right: SocialIcons + Navbar sitting right beside Headshot */}
           <div className="col-12 col-md-auto d-flex flex-column align-items-center align-items-md-start gap-3">
             <h1>Brian T. Gil</h1>
+            <span>Must start somewhere, just get started</span>
             <SocialIcons />
             <Navbar />
           </div>
@@ -33,7 +34,7 @@ function Main() {
         {/*<p className="mb-0">GitHub / GitLab</p>*/}
         <NowDashboard
           githubUsername="briantgil"
-          gitlabUsername="briantgil"
+          gitlabGroup="briangil"
         />
       </DarkBand>
 
