@@ -97,10 +97,19 @@ export default function App() {
 }
 ```
 
+force Vite to Clear its Dependency Cache & Restart
+```shell
+npm ls # list installed packages
+# Stop your dev server
+npx vite --force 
+```
+
 ## Style
 
 - LightBand: #F8FAFC (Ice Cloud)
 - DarkBand: #EBF1F8 (Soft Periwinkle)
 - Accent color for buttons/badges: #3B82F6 (Cornflower Blue)
 - Vibe: Fresh and developer-friendly without feeling cold or sterile
+
+
 

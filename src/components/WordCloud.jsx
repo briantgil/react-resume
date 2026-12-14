@@ -7,17 +7,25 @@ const WordCloud = ({ words = [], width = 600, height = 400 }) => {
   useEffect(() => {
     if (!words || words.length === 0) return;
 
-    const wordData = words.map((w) => ({
+    /*(const wordData = words.map((w) => ({
       text: w.text,
       size: Math.max(14, Math.min(72, w.value * 5)),
       color: w.color || `hsl(${Math.random() * 360}, 70%, 50%)`,
-    }));
+    }));*/
+
+    const scaleFactor = words.length > 15 ? 3 : 4.5;
+    const wordData = words.map((w) => ({
+      text: w.text,
+      size: Math.max(14, Math.min(64, w.value * scaleFactor)),
+      color: w.color,
+    }));    
 
     const layout = cloud()
       .size([width, height])
       .words(wordData)
       .padding(5)
-      .rotate(() => (Math.random() > 0.5 ? 0 : 90))
+      //.rotate(() => (Math.random() > 0.5 ? 0 : 90))
+      .rotate((d) => (d.text.length > 10 ? 0 : Math.random() > 0.5 ? 0 : 90))      
       .font('Impact, sans-serif')
       .fontSize((d) => d.size)
       .on('end', (computedWords) => {
