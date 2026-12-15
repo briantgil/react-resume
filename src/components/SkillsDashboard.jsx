@@ -45,7 +45,7 @@ export function SkillsDashboard({}) {
             <div className="card-body d-flex flex-column justify-content-between">
               <div>
                 <div className="small text-uppercase text-muted fw-semibold mb-2">
-                  🐙 Word Cloud
+                  ☁️ Skills Cloud
                 </div>
                 <WordCloud words={sampleWords} width={600} height={400} />
               </div>
@@ -59,10 +59,10 @@ export function SkillsDashboard({}) {
             <div className="card-body d-flex flex-column justify-content-between">
               <div>
                 <div className="small text-uppercase text-muted fw-semibold mb-2">
-                  🦊 Discovered Modular Multiplication Ascii Art
+                  🚀 Modular Multiplication Ascii Art
                 </div>
                   {/*<img src="https://github.com/briantgil/ceyley-tables/blob/8eda0634a86c0e7fc91fd2c35559e90756721aa9/images/mod_mult.png?raw=true" alt="modular multiplication ascii art" className="img-fluid rounded" />*/}
-                  <img src="https://github.com/briantgil/ceyley-tables/blob/8eda0634a86c0e7fc91fd2c35559e90756721aa9/images/mod_mult.png?raw=true" alt="modular multiplication ascii art" className="img-fl" />
+                  <a href="https://github.com/briantgil/ceyley-tables" ><img src="https://github.com/briantgil/ceyley-tables/blob/8eda0634a86c0e7fc91fd2c35559e90756721aa9/images/mod_mult.png?raw=true" alt="modular multiplication ascii art" className="img-fl" /></a>
               </div>
             </div>
           </div>

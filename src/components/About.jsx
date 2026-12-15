@@ -19,7 +19,7 @@ export default function About(){
                 {/* Right: SocialIcons + Navbar sitting right beside Headshot */}
                 <div className="col-12 col-md-auto d-flex flex-column align-items-center align-items-md-start gap-3">
                     <h1>Brian T. Gil</h1>
-                    <span>Must start somewhere, just get started</span>
+                    <span>We all must start somewhere, just get started</span>
                     <SocialIcons />
                     <Navbar />
                 </div>
