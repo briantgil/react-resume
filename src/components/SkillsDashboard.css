@@ -1,0 +1,10 @@
+.img-fl {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 450px;
+    object-fit: contain; /*Use 'cover' if you want it to fill a fixed height without letterboxing*/
+    display: block;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
