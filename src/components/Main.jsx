@@ -46,10 +46,9 @@ function Main() {
       </LightBand>
 
       <DarkBand>
-        <h2>Contact</h2>
+        {/*<h2>Contact</h2>*/}
         {/*<p className="mb-0">Contact me</p>*/}
-        <ContactBadge />
-        <Footer />
+        <Footer />     
       </DarkBand>
     </>
   )
