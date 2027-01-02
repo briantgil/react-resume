@@ -111,6 +111,3 @@ Colors
 - DarkBand: #EBF1F8 (Soft Periwinkle)
 - Accent color for buttons/badges: #3B82F6 (Cornflower Blue)
 
-
-
-
