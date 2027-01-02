@@ -104,12 +104,13 @@ npm ls # list installed packages
 npx vite --force 
 ```
 
-## Style
+## Styles
 
+Colors
 - LightBand: #F8FAFC (Ice Cloud)
 - DarkBand: #EBF1F8 (Soft Periwinkle)
 - Accent color for buttons/badges: #3B82F6 (Cornflower Blue)
-- Vibe: Fresh and developer-friendly without feeling cold or sterile
+
 
 
 
